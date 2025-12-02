@@ -12,11 +12,11 @@ Este repositório servirá como referência futura e também como portfólio de 
 
 ## 📘 Informações do Curso
 
-- **Nome do curso:** Java Masterclass – Do Zero ao Avançado  
+- **Nome do curso:** Java Masterclass 2025: 130+ Hours of Expert Lessons
 - **Total de seções:** 45  
 - **Total de aulas:** 736  
 - **Carga horária:** 135h  
-- **Status atual:** ❌ Não iniciado  
+- **Status atual:** Iniciado 
 - **Tecnologia principal:** Java  
 
 ---
@@ -24,10 +24,9 @@ Este repositório servirá como referência futura e também como portfólio de 
 ## ⏳ Progresso Geral
 
 ### 📌 Status do Curso
-- **Início:** _a definir_  
-- **Última atualização:** _a definir_  
-- **Progresso atual:** `0%`  
-- Nenhuma seção concluída por enquanto.
+- **Início:** 02 de dezembro de 2025  
+- **Última atualização:** 02 de dezembro de 2025  
+- **Progresso atual:** `1%`  
 
 ---
 
@@ -79,7 +78,7 @@ Exemplo de releases futuras:
 ---
 
 ## 📅 Roadmap de Estudos
-- [ ] Iniciar o curso  
+- [x] Iniciar o curso  
 - [ ] Completar módulos iniciais de fundamentos  
 - [ ] Consolidar conhecimento em POO  
 - [ ] Desenvolver mini-projetos  
